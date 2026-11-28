@@ -1,0 +1,11 @@
+{
+  "sample": { "images": true },
+  "downloads": {},
+  "user": {},
+  "desktop": {},
+  "db": {
+    "rules": [
+      { "path": "settings", "read": "view", "write": "owner" }
+    ]
+  }
+}
