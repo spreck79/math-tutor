@@ -2,7 +2,7 @@
 
 ## Docs update (2026-11-29)
 
-- One-click "Make my copy in Claude" link in README and INSTALL.md.
+- Copy-and-paste setup message in README and INSTALL.md: paste it into Claude to make your own copy.
 
 ## 1.0 (2026-11-28)
 

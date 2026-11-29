@@ -29,11 +29,15 @@ Also:
 
 Math Tutor needs Claude to read photos, write lessons and give hints, so it runs as a **Claude artifact**.
 
-**One click:** [**Make my copy in Claude**](https://claude.ai/new?q=Make%20me%20my%20own%20copy%20of%20Math%20Tutor%20from%20https%3A%2F%2Fgithub.com%2Fspreck79%2Fmath-tutor%20.%20Clone%20it%20%28git%20clone%20--depth%201%20https%3A%2F%2Fgithub.com%2Fspreck79%2Fmath-tutor%29%2C%20then%20publish%20its%20index.html%20from%20disk%2C%20unchanged%2C%20as%20a%20new%20artifact%20titled%20%22Math%20Tutor%22%2C%20and%20declare%20the%20capabilities%20exactly%20as%20listed%20in%20its%20capabilities.json.%20Do%20not%20rewrite%2C%20retype%20or%20%22improve%22%20the%20file.%20When%20it%20is%20done%2C%20give%20me%20the%20link.)
+**Copy and paste:** start a new chat in Claude, paste this, and press send:
 
-Opens Claude with the setup message filled in. Press send. Claude copies the files from this repo and publishes your own Math Tutor. Needs a Claude account with **Code execution and file creation** on.
+```
+Make me my own copy of Math Tutor from https://github.com/spreck79/math-tutor . Clone it (git clone --depth 1 https://github.com/spreck79/math-tutor), then publish its index.html from disk, unchanged, as a new artifact titled "Math Tutor", and declare the capabilities exactly as listed in its capabilities.json. Do not rewrite, retype or "improve" the file. When it is done, give me the link.
+```
 
-**By hand** (if the link doesn't work):
+Claude copies the files from this repo and publishes your own Math Tutor, then gives you the link. Needs a Claude account with **Code execution and file creation** on.
+
+**By hand** (if that doesn't work):
 
 1. Download `index.html` and `capabilities.json` from this repo.
 2. In a Claude chat, attach both files and say:
