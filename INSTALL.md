@@ -16,6 +16,19 @@ Math Tutor runs as a **Claude artifact**: a web page that lives in your Claude a
 **You need:** a Claude account (any plan) and **Code execution and file creation** turned on.
 Turn it on in **Settings > Capabilities** (Free, Pro, Max), or ask your admin to turn it on in **Organization settings > Capabilities** (Team, Enterprise).
 
+### Fastest: one click
+
+1. Click [**Make my copy in Claude**](https://claude.ai/new?q=Make%20me%20my%20own%20copy%20of%20Math%20Tutor%20from%20https%3A%2F%2Fgithub.com%2Fspreck79%2Fmath-tutor%20.%20Clone%20it%20%28git%20clone%20--depth%201%20https%3A%2F%2Fgithub.com%2Fspreck79%2Fmath-tutor%29%2C%20then%20publish%20its%20index.html%20from%20disk%2C%20unchanged%2C%20as%20a%20new%20artifact%20titled%20%22Math%20Tutor%22%2C%20and%20declare%20the%20capabilities%20exactly%20as%20listed%20in%20its%20capabilities.json.%20Do%20not%20rewrite%2C%20retype%20or%20%22improve%22%20the%20file.%20When%20it%20is%20done%2C%20give%20me%20the%20link.). Claude opens with this message filled in:
+
+   > Make me my own copy of Math Tutor from https://github.com/spreck79/math-tutor . Clone it (git clone --depth 1 https://github.com/spreck79/math-tutor), then publish its index.html from disk, unchanged, as a new artifact titled "Math Tutor", and declare the capabilities exactly as listed in its capabilities.json. Do not rewrite, retype or "improve" the file. When it is done, give me the link.
+
+2. Press **send**. Claude copies the files from GitHub and publishes your artifact.
+3. Open the link Claude gives you. You'll find it later in the **Artifacts** tab.
+
+On a phone the link opens the Claude app or claude.ai. Long links sometimes lose the message; if the box is empty, use the by-hand steps.
+
+### By hand
+
 1. Download two files from this repo: `index.html` and `capabilities.json`.
    - On GitHub: open each file, then click the **Download raw file** button. Or use **Code > Download ZIP** and unzip it.
 2. Open [claude.ai](https://claude.ai) (or the Claude desktop app) and start a new chat.
@@ -24,7 +37,6 @@ Turn it on in **Settings > Capabilities** (Free, Pro, Max), or ask your admin to
    > Publish index.html as an artifact titled "Math Tutor" and declare the capabilities in capabilities.json.
 
 4. Claude publishes it and shows a card with the link. Open it.
-5. You'll find it later in the **Artifacts** tab in the sidebar.
 
 **Your copy starts empty:** no homework, no topics, no progress, no PIN. The first person to open **Teacher** picks a 4-digit PIN.
 

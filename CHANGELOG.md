@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1 (2026-11-29)
+
+- One-click "Make my copy in Claude" link in README and INSTALL.md.
+
 ## 1.0 (2026-11-28)
 
 First public release.
