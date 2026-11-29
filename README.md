@@ -1,12 +1,12 @@
 # Math Tutor
 
-**Version 1.0** (November 28, 2026). See [CHANGELOG.md](CHANGELOG.md).
+**Version 1.0.1** (November 29, 2026). See [the changelog](docs/changelog.md).
 
 A math tutor that teaches instead of handing out answers. Type a problem or snap a photo of homework, and Math Tutor walks you through it with hints, checks your answers, and keeps the full solution locked until you get it right.
 
 One HTML file. Runs as a Claude artifact on phone, tablet and computer, in light and dark.
 
-![Math Tutor on a computer](docs/desktop-light.png)
+![Math Tutor on a computer](docs/screenshots/desktop-light.png)
 
 ## What it does
 
@@ -25,6 +25,14 @@ Also:
 - **Saves to your Claude account.** Homework, topics and progress follow you between devices and through updates.
 - **Desktop app.** Install it from the Claude desktop app to grade a whole folder of papers into a "Graded" subfolder.
 
+## What's in this repo
+
+| Folder | What's there |
+| --- | --- |
+| `page/` | The app: `index.html` and `capabilities.json`. This is what gets published as the artifact. |
+| `docs/` | The [install guide](docs/install.md), [changelog](docs/changelog.md), [developer notes](docs/developer-notes.md) and screenshots |
+| `assets/` | The Math Tutor icon (light and dark) and design previews |
+
 ## Get it running
 
 Math Tutor needs Claude to read photos, write lessons and give hints, so it runs as a **Claude artifact**.
@@ -32,19 +40,19 @@ Math Tutor needs Claude to read photos, write lessons and give hints, so it runs
 **Copy and paste:** start a new chat in Claude, paste this, and press send:
 
 ```
-Make me my own copy of Math Tutor from https://github.com/spreck79/math-tutor . Clone it (git clone --depth 1 https://github.com/spreck79/math-tutor), then publish its index.html from disk, unchanged, as a new artifact titled "Math Tutor", and declare the capabilities exactly as listed in its capabilities.json. Do not rewrite, retype or "improve" the file. When it is done, give me the link.
+Make me my own copy of Math Tutor from https://github.com/spreck79/math-tutor . Clone it (git clone --depth 1 https://github.com/spreck79/math-tutor), then publish its page/index.html from disk, unchanged, as a new artifact titled "Math Tutor", and declare the capabilities exactly as listed in its page/capabilities.json. Do not rewrite, retype or "improve" the file. When it is done, give me the link.
 ```
 
 Claude copies the files from this repo and publishes your own Math Tutor, then gives you the link. Needs a Claude account with **Code execution and file creation** on.
 
 **By hand** (if that doesn't work):
 
-1. Download `index.html` and `capabilities.json` from this repo.
+1. Download `page/index.html` and `page/capabilities.json` from this repo.
 2. In a Claude chat, attach both files and say:
    > Publish index.html as an artifact titled "Math Tutor" and declare the capabilities in capabilities.json.
 3. Open the artifact. That's it.
 
-**Step-by-step guide:** see [INSTALL.md](INSTALL.md) for making your copy, sharing it, installing it as a Mac or Windows app, and adding it to an iPhone or Android home screen.
+**Step-by-step guide:** see [the install guide](docs/install.md) for making your copy, sharing it, installing it as a Mac or Windows app, and adding it to an iPhone or Android home screen.
 
 **What starts empty:** your copy has no homework, no added topics, no progress and no PIN. The first time someone opens Teacher, they pick a 4-digit PIN.
 
@@ -81,13 +89,13 @@ The code is MIT licensed (see `LICENSE`). The **spreck79** name, logo, the Math 
 - Remove the side-quest badge (`<div class="s79-credit">` in the footer).
 - Colours are CSS variables in the last `<style>` block (`--s79-*`), in light and dark.
 
-See `HANDOFF.md` for how the code is put together.
+See [the developer notes](docs/developer-notes.md) for how the code is put together.
 
 ## Screens
 
 | Phone | Dark |
 | --- | --- |
-| ![Phone](docs/phone-light.png) | ![Dark mode](docs/desktop-dark.png) |
+| ![Phone](docs/screenshots/phone-light.png) | ![Dark mode](docs/screenshots/desktop-dark.png) |
 
 ---
 

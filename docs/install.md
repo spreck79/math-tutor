@@ -22,7 +22,7 @@ Turn it on in **Settings > Capabilities** (Free, Pro, Max), or ask your admin to
 2. Copy this whole message, paste it in, and press **send**:
 
 ```
-Make me my own copy of Math Tutor from https://github.com/spreck79/math-tutor . Clone it (git clone --depth 1 https://github.com/spreck79/math-tutor), then publish its index.html from disk, unchanged, as a new artifact titled "Math Tutor", and declare the capabilities exactly as listed in its capabilities.json. Do not rewrite, retype or "improve" the file. When it is done, give me the link.
+Make me my own copy of Math Tutor from https://github.com/spreck79/math-tutor . Clone it (git clone --depth 1 https://github.com/spreck79/math-tutor), then publish its page/index.html from disk, unchanged, as a new artifact titled "Math Tutor", and declare the capabilities exactly as listed in its page/capabilities.json. Do not rewrite, retype or "improve" the file. When it is done, give me the link.
 ```
 
 3. Claude copies the files from GitHub and publishes your artifact. Open the link it gives you. You'll find it later in the **Artifacts** tab.
@@ -31,7 +31,7 @@ If Claude says it can't reach GitHub, use the by-hand steps.
 
 ### By hand
 
-1. Download two files from this repo: `index.html` and `capabilities.json`.
+1. Download two files from this repo's `page` folder: `index.html` and `capabilities.json`.
    - On GitHub: open each file, then click the **Download raw file** button. Or use **Code > Download ZIP** and unzip it.
 2. Open [claude.ai](https://claude.ai) (or the Claude desktop app) and start a new chat.
 3. Attach both files and send this message:
@@ -54,7 +54,7 @@ Do this on **claude.ai in a browser or the desktop app**. The iPhone and Android
 2. Under **Who has access**, pick who can open it (anyone with the link, your organization, or specific people by email, depending on your plan).
 3. Copy the link and send it.
 
-For students, see "Sharing with students" in the [README](README.md): give each student their own Claude account so their homework and progress save to their account.
+For students, see "Sharing with students" in the [README](../README.md): give each student their own Claude account so their homework and progress save to their account.
 
 ---
 
@@ -128,7 +128,7 @@ There's no installed app on iPhone yet, but you have two easy options.
 
 ## 6. Updating your copy
 
-When this repo gets a new `index.html`:
+When this repo gets a new `page/index.html`:
 
 1. Open the chat where you made your artifact (or a new chat).
 2. Attach the new `index.html` and say:

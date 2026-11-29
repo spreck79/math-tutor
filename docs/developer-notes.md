@@ -1,8 +1,8 @@
-# Math Tutor: handoff notes
+# Math Tutor: developer notes
 
-For version 1.0. The version shows in the app under **About answers** and in the comment at the top of `index.html`. Bump both, and add a CHANGELOG entry, for each release.
+For version 1.0.1. The version shows in the app under **About answers** and in the comment at the top of `page/index.html`. Bump both, and add an entry to `docs/changelog.md`, for each release.
 
-For anyone (person or Claude) changing the code. Everything lives in `index.html`: markup, CSS and JavaScript, with no build step.
+For anyone (person or Claude) changing the code. Everything lives in `page/index.html`: markup, CSS and JavaScript, with no build step.
 
 ## Layout of `index.html`
 

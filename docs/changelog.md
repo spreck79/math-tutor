@@ -1,8 +1,10 @@
 # Changelog
 
-## Docs update (2026-11-29)
+## 1.0.1 (2026-11-29)
 
-- Copy-and-paste setup message in README and INSTALL.md: paste it into Claude to make your own copy.
+- Fixed: answers with a space before the variable ("3 x^2") were marked wrong in Calculators and Topics.
+- Repo tidied: the app is now in `page/`, guides in `docs/`, screenshots in `docs/screenshots/`.
+- Copy-and-paste setup message in the README and install guide: paste it into Claude to make your own copy.
 
 ## 1.0 (2026-11-28)
 
@@ -16,4 +18,4 @@ First public release.
 - **Answer reading:** words, fractions, mixed numbers, units, money, intervals, systems (a and b boxes), rounding rules.
 - **Calculators** and an exact math engine that works without Claude.
 - **spreck79 Prairie design**, light and dark, with its own icon.
-- **Install guide** for desktop app, iPhone and Android ([INSTALL.md](INSTALL.md)).
+- **Install guide** for desktop app, iPhone and Android ([install guide](install.md)).
