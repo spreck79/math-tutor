@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1 (2026-11-29)
+## Docs update (2026-11-29)
 
 - One-click "Make my copy in Claude" link in README and INSTALL.md.
 
